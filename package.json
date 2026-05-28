@@ -1,0 +1,46 @@
+{
+  "name": "@corder/mcp",
+  "version": "0.1.0",
+  "description": "Model Context Protocol server for Corder — exposes your meetings, transcripts, summaries, and action items to any MCP-compatible client (Claude Desktop, Claude Code, Cursor, ChatGPT, ...).",
+  "type": "module",
+  "main": "dist/index.js",
+  "bin": {
+    "corder-mcp": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsx src/index.ts",
+    "start": "node dist/index.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0",
+    "@supabase/supabase-js": "^2.46.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "tsx": "^4.0.0",
+    "typescript": "^5.6.0"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "keywords": [
+    "mcp",
+    "corder",
+    "ai",
+    "meetings",
+    "transcripts",
+    "claude",
+    "cursor"
+  ],
+  "license": "MIT",
+  "homepage": "https://getcorder.com",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/halinskiy/corder-mcp"
+  }
+}
