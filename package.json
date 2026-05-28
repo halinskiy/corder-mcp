@@ -1,5 +1,5 @@
 {
-  "name": "@corder/mcp",
+  "name": "corder-mcp",
   "version": "0.1.0",
   "description": "Model Context Protocol server for Corder — exposes your meetings, transcripts, summaries, and action items to any MCP-compatible client (Claude Desktop, Claude Code, Cursor, ChatGPT, ...).",
   "type": "module",

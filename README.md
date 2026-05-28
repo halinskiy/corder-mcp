@@ -16,13 +16,13 @@ Behind the scenes the assistant calls `list_meetings`, `get_meeting`, `search_tr
 Requires Node.js ≥ 18.
 
 ```bash
-npm install -g @corder/mcp
+npm install -g corder-mcp
 ```
 
 Or run on-demand with `npx`:
 
 ```bash
-CORDER_TOKEN=<your_token> npx -y @corder/mcp
+CORDER_TOKEN=<your_token> npx -y corder-mcp
 ```
 
 ## Get your token
@@ -40,7 +40,7 @@ Edit `~/Library/Application Support/Claude/claude_desktop_config.json` (macOS) o
   "mcpServers": {
     "corder": {
       "command": "npx",
-      "args": ["-y", "@corder/mcp"],
+      "args": ["-y", "corder-mcp"],
       "env": {
         "CORDER_TOKEN": "eyJ..."
       }
@@ -60,7 +60,7 @@ Restart Claude Desktop. The Corder tools appear in the tool picker.
   "mcpServers": {
     "corder": {
       "command": "npx",
-      "args": ["-y", "@corder/mcp"],
+      "args": ["-y", "corder-mcp"],
       "env": { "CORDER_TOKEN": "eyJ..." }
     }
   }
@@ -70,7 +70,7 @@ Restart Claude Desktop. The Corder tools appear in the tool picker.
 ## Claude Code
 
 ```bash
-claude mcp add corder npx -y @corder/mcp -e CORDER_TOKEN=eyJ...
+claude mcp add corder npx -y corder-mcp -e CORDER_TOKEN=eyJ...
 ```
 
 ## Tools
